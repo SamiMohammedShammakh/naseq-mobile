@@ -1,0 +1,902 @@
+{
+ "generated_at": "2026-12-09T06:45:02.304Z",
+ "source": "NASEQ demo seed",
+ "settings": {
+  "store": {
+   "name": "نَسَق",
+   "name_en": "NASEQ",
+   "tagline": "ملابس وأحذية وإكسسوارات بنَسَق واحد",
+   "currency": "TRY",
+   "currency_label": "₺",
+   "minor_units": 2,
+   "phone_country": "TR",
+   "demo_notice": "نسخة عرض تجريبية للدورة — المنتجات والأسعار ورسوم الشحن غير حقيقية، والصور مولّدة وموسومة"
+  },
+  "contact": {
+   "phone": "+90 212 000 00 00",
+   "whatsapp": "+90 500 000 00 00",
+   "email": "hello@naseq.example",
+   "address": "إسطنبول — كاديكوي (عنوان تجريبي)",
+   "instagram": "naseq.store",
+   "hours": "يوميًا ١٠:٠٠ – ٢٢:٠٠ (بتوقيت تركيا)"
+  },
+  "shipping": {
+   "zones": [
+    {
+     "id": "istanbul",
+     "name": "إسطنبول",
+     "fee": 7990,
+     "free_over": 150000,
+     "eta": "١–٢ يوم عمل",
+     "active": true
+    },
+    {
+     "id": "tr-metro",
+     "name": "أنقرة وإزمير وبورصة وأنطاليا",
+     "fee": 9990,
+     "free_over": 200000,
+     "eta": "٢–٣ أيام عمل",
+     "active": true
+    },
+    {
+     "id": "tr-other",
+     "name": "بقية الولايات التركية",
+     "fee": 12990,
+     "free_over": 250000,
+     "eta": "٢–٤ أيام عمل",
+     "active": true
+    }
+   ]
+  }
+ },
+ "categories": [
+  {
+   "slug": "clothing",
+   "name": "الملابس",
+   "sort": 1,
+   "products": 3
+  },
+  {
+   "slug": "shoes",
+   "name": "الأحذية",
+   "sort": 2,
+   "products": 3
+  },
+  {
+   "slug": "accessories",
+   "name": "الإكسسوارات",
+   "sort": 3,
+   "products": 1
+  }
+ ],
+ "products": [
+  {
+   "id": 7,
+   "slug": "leather-crossbody-bag",
+   "name": "حقيبة كتف جلدية",
+   "subtitle": "جلد طبيعي بقفل ذهبي وحزام قابل للتعديل",
+   "category": "accessories",
+   "type": "bag",
+   "price": 289900,
+   "compare_price": null,
+   "featured": true,
+   "status": "published",
+   "code": "NSQ-BAG-07",
+   "colors": [
+    {
+     "id": 7,
+     "product_id": 7,
+     "name": "كونياك",
+     "hex": "#9A5530",
+     "stage_bg": null,
+     "price": null,
+     "sort": 0,
+     "in_stock": true
+    },
+    {
+     "id": 8,
+     "product_id": 7,
+     "name": "عنابي",
+     "hex": "#6A2433",
+     "stage_bg": null,
+     "price": null,
+     "sort": 1,
+     "in_stock": true
+    }
+   ],
+   "sizes": [
+    "مقاس واحد"
+   ],
+   "in_stock": true,
+   "image": {
+    "id": 10,
+    "product_id": 7,
+    "color_id": 7,
+    "role": "alone",
+    "url_lg": "/media/demo/photos/IJD9e7HwnLAd-sm.webp",
+    "url_sm": "/media/demo/photos/IJD9e7HwnLAd-sm.webp",
+    "url_avif": null,
+    "width": 991,
+    "height": 991,
+    "alt": "حقيبة كتف جلدية — كونياك",
+    "sort": 0,
+    "is_primary": 1,
+    "kind": "ai",
+    "illustrative": 1,
+    "ref_media_id": null
+   },
+   "media": [
+    {
+     "id": 10,
+     "product_id": 7,
+     "color_id": 7,
+     "role": "alone",
+     "url_lg": "/media/demo/photos/IJD9e7HwnLAd-sm.webp",
+     "url_sm": "/media/demo/photos/IJD9e7HwnLAd-sm.webp",
+     "url_avif": null,
+     "width": 991,
+     "height": 991,
+     "alt": "حقيبة كتف جلدية — كونياك",
+     "sort": 0,
+     "is_primary": 1,
+     "kind": "ai",
+     "illustrative": 1,
+     "ref_media_id": null
+    },
+    {
+     "id": 11,
+     "product_id": 7,
+     "color_id": 8,
+     "role": "alone",
+     "url_lg": "/media/demo/photos/96g0h3Eg2XtE-sm.webp",
+     "url_sm": "/media/demo/photos/96g0h3Eg2XtE-sm.webp",
+     "url_avif": null,
+     "width": 991,
+     "height": 991,
+     "alt": "حقيبة كتف جلدية — عنابي",
+     "sort": 4,
+     "is_primary": 0,
+     "kind": "ai",
+     "illustrative": 1,
+     "ref_media_id": null
+    }
+   ],
+   "has3d": false,
+   "description": "تفصيلة تُكمل الإطلالة، مصنوعة بخياطة يدوية مزدوجة وحواف مصبوغة.\n**العناية:** تجنّب الماء المباشر واستخدم مرطب جلد كل بضعة أشهر.",
+   "size_guide": "الحزام: ٩٠ لخصر ٧٦–٨٤ سم | ١٠٠ لخصر ٨٥–٩٤ | ١١٠ لخصر ٩٥–١٠٤.",
+   "model3d_url": null,
+   "variants": [
+    {
+     "id": 28,
+     "product_id": 7,
+     "color_id": 7,
+     "size": "مقاس واحد",
+     "sku": "NSQ-BAG-07-1-OS",
+     "stock": 4
+    },
+    {
+     "id": 29,
+     "product_id": 7,
+     "color_id": 8,
+     "size": "مقاس واحد",
+     "sku": "NSQ-BAG-07-2-OS",
+     "stock": 5
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "slug": "suede-chelsea-boot",
+   "name": "بوت تشيلسي سويدي",
+   "subtitle": "سويد ناعم وجوانب مطاطية",
+   "category": "shoes",
+   "type": "boot",
+   "price": 479900,
+   "compare_price": null,
+   "featured": true,
+   "status": "published",
+   "code": "NSQ-CHB-06",
+   "colors": [
+    {
+     "id": 6,
+     "product_id": 6,
+     "name": "بني رملي",
+     "hex": "#A57C55",
+     "stage_bg": null,
+     "price": null,
+     "sort": 0,
+     "in_stock": true
+    }
+   ],
+   "sizes": [
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "in_stock": true,
+   "image": {
+    "id": 9,
+    "product_id": 6,
+    "color_id": 6,
+    "role": "alone",
+    "url_lg": "/media/demo/photos/vBFgKEzu3XAp-sm.webp",
+    "url_sm": "/media/demo/photos/vBFgKEzu3XAp-sm.webp",
+    "url_avif": null,
+    "width": 1200,
+    "height": 786,
+    "alt": "بوت تشيلسي سويدي — بني رملي",
+    "sort": 0,
+    "is_primary": 1,
+    "kind": "ai",
+    "illustrative": 1,
+    "ref_media_id": null
+   },
+   "media": [
+    {
+     "id": 9,
+     "product_id": 6,
+     "color_id": 6,
+     "role": "alone",
+     "url_lg": "/media/demo/photos/vBFgKEzu3XAp-sm.webp",
+     "url_sm": "/media/demo/photos/vBFgKEzu3XAp-sm.webp",
+     "url_avif": null,
+     "width": 1200,
+     "height": 786,
+     "alt": "بوت تشيلسي سويدي — بني رملي",
+     "sort": 0,
+     "is_primary": 1,
+     "kind": "ai",
+     "illustrative": 1,
+     "ref_media_id": null
+    }
+   ],
+   "has3d": false,
+   "description": "زوج مصمم للمشي اليومي براحة، بنعل داخلي مبطّن قابل للإزالة. اختر مقاسك المعتاد.\n**العناية:** نظّف بقطعة قماش رطبة واتركه يجف بعيدًا عن الحرارة.",
+   "size_guide": "المقاسات أوروبية: ٤٠ = ٢٥٫٥ سم | ٤١ = ٢٦ | ٤٢ = ٢٦٫٧ | ٤٣ = ٢٧٫٣ | ٤٤ = ٢٨ سم (طول القدم).",
+   "model3d_url": null,
+   "variants": [
+    {
+     "id": 23,
+     "product_id": 6,
+     "color_id": 6,
+     "size": "40",
+     "sku": "NSQ-CHB-06-1-40",
+     "stock": 7
+    },
+    {
+     "id": 24,
+     "product_id": 6,
+     "color_id": 6,
+     "size": "41",
+     "sku": "NSQ-CHB-06-1-41",
+     "stock": 2
+    },
+    {
+     "id": 25,
+     "product_id": 6,
+     "color_id": 6,
+     "size": "42",
+     "sku": "NSQ-CHB-06-1-42",
+     "stock": 5
+    },
+    {
+     "id": 26,
+     "product_id": 6,
+     "color_id": 6,
+     "size": "43",
+     "sku": "NSQ-CHB-06-1-43",
+     "stock": 2
+    },
+    {
+     "id": 27,
+     "product_id": 6,
+     "color_id": 6,
+     "size": "44",
+     "sku": "NSQ-CHB-06-1-44",
+     "stock": 0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "slug": "polished-leather-loafer",
+   "name": "لوفر جلد مصقول",
+   "subtitle": "جلد عجل بنعل جلدي وكعب منخفض",
+   "category": "shoes",
+   "type": "loafer",
+   "price": 419900,
+   "compare_price": null,
+   "featured": true,
+   "status": "published",
+   "code": "NSQ-LOF-05",
+   "colors": [
+    {
+     "id": 5,
+     "product_id": 5,
+     "name": "بني داكن",
+     "hex": "#4A2A22",
+     "stage_bg": null,
+     "price": null,
+     "sort": 0,
+     "in_stock": true
+    }
+   ],
+   "sizes": [
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "in_stock": true,
+   "image": {
+    "id": 8,
+    "product_id": 5,
+    "color_id": 5,
+    "role": "alone",
+    "url_lg": "/media/demo/photos/EvqlxmEu7BQP-sm.webp",
+    "url_sm": "/media/demo/photos/EvqlxmEu7BQP-sm.webp",
+    "url_avif": null,
+    "width": 1200,
+    "height": 523,
+    "alt": "لوفر جلد مصقول — بني داكن",
+    "sort": 0,
+    "is_primary": 1,
+    "kind": "ai",
+    "illustrative": 1,
+    "ref_media_id": null
+   },
+   "media": [
+    {
+     "id": 8,
+     "product_id": 5,
+     "color_id": 5,
+     "role": "alone",
+     "url_lg": "/media/demo/photos/EvqlxmEu7BQP-sm.webp",
+     "url_sm": "/media/demo/photos/EvqlxmEu7BQP-sm.webp",
+     "url_avif": null,
+     "width": 1200,
+     "height": 523,
+     "alt": "لوفر جلد مصقول — بني داكن",
+     "sort": 0,
+     "is_primary": 1,
+     "kind": "ai",
+     "illustrative": 1,
+     "ref_media_id": null
+    }
+   ],
+   "has3d": false,
+   "description": "زوج مصمم للمشي اليومي براحة، بنعل داخلي مبطّن قابل للإزالة. اختر مقاسك المعتاد.\n**العناية:** نظّف بقطعة قماش رطبة واتركه يجف بعيدًا عن الحرارة.",
+   "size_guide": "المقاسات أوروبية: ٤٠ = ٢٥٫٥ سم | ٤١ = ٢٦ | ٤٢ = ٢٦٫٧ | ٤٣ = ٢٧٫٣ | ٤٤ = ٢٨ سم (طول القدم).",
+   "model3d_url": null,
+   "variants": [
+    {
+     "id": 18,
+     "product_id": 5,
+     "color_id": 5,
+     "size": "40",
+     "sku": "NSQ-LOF-05-1-40",
+     "stock": 4
+    },
+    {
+     "id": 19,
+     "product_id": 5,
+     "color_id": 5,
+     "size": "41",
+     "sku": "NSQ-LOF-05-1-41",
+     "stock": 2
+    },
+    {
+     "id": 20,
+     "product_id": 5,
+     "color_id": 5,
+     "size": "42",
+     "sku": "NSQ-LOF-05-1-42",
+     "stock": 6
+    },
+    {
+     "id": 21,
+     "product_id": 5,
+     "color_id": 5,
+     "size": "43",
+     "sku": "NSQ-LOF-05-1-43",
+     "stock": 5
+    },
+    {
+     "id": 22,
+     "product_id": 5,
+     "color_id": 5,
+     "size": "44",
+     "sku": "NSQ-LOF-05-1-44",
+     "stock": 7
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "slug": "classic-leather-sneaker",
+   "name": "سنيكرز جلد كلاسيك",
+   "subtitle": "جلد ناعم بكعب عنابي ونعل مخيط",
+   "category": "shoes",
+   "type": "sneaker",
+   "price": 329900,
+   "compare_price": null,
+   "featured": true,
+   "status": "published",
+   "code": "NSQ-SNK-04",
+   "colors": [
+    {
+     "id": 4,
+     "product_id": 4,
+     "name": "عاجي وعنابي",
+     "hex": "#F2EFEA",
+     "stage_bg": null,
+     "price": null,
+     "sort": 0,
+     "in_stock": true
+    }
+   ],
+   "sizes": [
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "in_stock": true,
+   "image": {
+    "id": 7,
+    "product_id": 4,
+    "color_id": 4,
+    "role": "alone",
+    "url_lg": "/media/demo/photos/5AtE2dsAHnqT-sm.webp",
+    "url_sm": "/media/demo/photos/5AtE2dsAHnqT-sm.webp",
+    "url_avif": null,
+    "width": 1200,
+    "height": 596,
+    "alt": "سنيكرز جلد كلاسيك — عاجي وعنابي",
+    "sort": 0,
+    "is_primary": 1,
+    "kind": "ai",
+    "illustrative": 1,
+    "ref_media_id": null
+   },
+   "media": [
+    {
+     "id": 7,
+     "product_id": 4,
+     "color_id": 4,
+     "role": "alone",
+     "url_lg": "/media/demo/photos/5AtE2dsAHnqT-sm.webp",
+     "url_sm": "/media/demo/photos/5AtE2dsAHnqT-sm.webp",
+     "url_avif": null,
+     "width": 1200,
+     "height": 596,
+     "alt": "سنيكرز جلد كلاسيك — عاجي وعنابي",
+     "sort": 0,
+     "is_primary": 1,
+     "kind": "ai",
+     "illustrative": 1,
+     "ref_media_id": null
+    }
+   ],
+   "has3d": false,
+   "description": "زوج مصمم للمشي اليومي براحة، بنعل داخلي مبطّن قابل للإزالة. اختر مقاسك المعتاد.\n**العناية:** نظّف بقطعة قماش رطبة واتركه يجف بعيدًا عن الحرارة.",
+   "size_guide": "المقاسات أوروبية: ٤٠ = ٢٥٫٥ سم | ٤١ = ٢٦ | ٤٢ = ٢٦٫٧ | ٤٣ = ٢٧٫٣ | ٤٤ = ٢٨ سم (طول القدم).",
+   "model3d_url": null,
+   "variants": [
+    {
+     "id": 13,
+     "product_id": 4,
+     "color_id": 4,
+     "size": "40",
+     "sku": "NSQ-SNK-04-1-40",
+     "stock": 8
+    },
+    {
+     "id": 14,
+     "product_id": 4,
+     "color_id": 4,
+     "size": "41",
+     "sku": "NSQ-SNK-04-1-41",
+     "stock": 5
+    },
+    {
+     "id": 15,
+     "product_id": 4,
+     "color_id": 4,
+     "size": "42",
+     "sku": "NSQ-SNK-04-1-42",
+     "stock": 3
+    },
+    {
+     "id": 16,
+     "product_id": 4,
+     "color_id": 4,
+     "size": "43",
+     "sku": "NSQ-SNK-04-1-43",
+     "stock": 2
+    },
+    {
+     "id": 17,
+     "product_id": 4,
+     "color_id": 4,
+     "size": "44",
+     "sku": "NSQ-SNK-04-1-44",
+     "stock": 3
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "slug": "long-wool-coat",
+   "name": "معطف صوف مزدوج الأزرار",
+   "subtitle": "صوف مخلوط بستة أزرار وطول فوق الركبة",
+   "category": "clothing",
+   "type": "coat",
+   "price": 649900,
+   "compare_price": 749900,
+   "featured": true,
+   "status": "published",
+   "code": "NSQ-COT-03",
+   "colors": [
+    {
+     "id": 3,
+     "product_id": 3,
+     "name": "جملي",
+     "hex": "#A67C55",
+     "stage_bg": null,
+     "price": null,
+     "sort": 0,
+     "in_stock": true
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "in_stock": true,
+   "image": {
+    "id": 5,
+    "product_id": 3,
+    "color_id": 3,
+    "role": "alone",
+    "url_lg": "/media/demo/photos/y4FQC3atI7ue-sm.webp",
+    "url_sm": "/media/demo/photos/y4FQC3atI7ue-sm.webp",
+    "url_avif": null,
+    "width": 1024,
+    "height": 1280,
+    "alt": "معطف صوف مزدوج الأزرار — جملي",
+    "sort": 0,
+    "is_primary": 1,
+    "kind": "ai",
+    "illustrative": 1,
+    "ref_media_id": null
+   },
+   "media": [
+    {
+     "id": 5,
+     "product_id": 3,
+     "color_id": 3,
+     "role": "alone",
+     "url_lg": "/media/demo/photos/y4FQC3atI7ue-sm.webp",
+     "url_sm": "/media/demo/photos/y4FQC3atI7ue-sm.webp",
+     "url_avif": null,
+     "width": 1024,
+     "height": 1280,
+     "alt": "معطف صوف مزدوج الأزرار — جملي",
+     "sort": 0,
+     "is_primary": 1,
+     "kind": "ai",
+     "illustrative": 1,
+     "ref_media_id": null
+    },
+    {
+     "id": 6,
+     "product_id": 3,
+     "color_id": 3,
+     "role": "model",
+     "url_lg": "/media/demo/photos/oPvFbePPNsok-sm.webp",
+     "url_sm": "/media/demo/photos/oPvFbePPNsok-sm.webp",
+     "url_avif": null,
+     "width": 1024,
+     "height": 1280,
+     "alt": "معطف صوف مزدوج الأزرار — جملي — على العارض",
+     "sort": 1,
+     "is_primary": 0,
+     "kind": "ai",
+     "illustrative": 1,
+     "ref_media_id": null
+    }
+   ],
+   "has3d": false,
+   "description": "قطعة أساسية مصممة لتُنسَّق مع بقية تشكيلة نَسَق. الخامة مختارة للاستخدام اليومي وتحافظ على شكلها بعد الغسيل.\n**العناية:** غسيل بارد على ٣٠° وتجفيف بالهواء.",
+   "size_guide": "S: صدر ٩٦–١٠٠ سم | M: ١٠٢–١٠٦ | L: ١٠٨–١١٢ | XL: ١١٤–١١٨\nالعارض طوله ١٨٥ سم ويرتدي مقاس M.",
+   "model3d_url": null,
+   "variants": [
+    {
+     "id": 9,
+     "product_id": 3,
+     "color_id": 3,
+     "size": "S",
+     "sku": "NSQ-COT-03-1-S",
+     "stock": 5
+    },
+    {
+     "id": 10,
+     "product_id": 3,
+     "color_id": 3,
+     "size": "M",
+     "sku": "NSQ-COT-03-1-M",
+     "stock": 2
+    },
+    {
+     "id": 11,
+     "product_id": 3,
+     "color_id": 3,
+     "size": "L",
+     "sku": "NSQ-COT-03-1-L",
+     "stock": 2
+    },
+    {
+     "id": 12,
+     "product_id": 3,
+     "color_id": 3,
+     "size": "XL",
+     "sku": "NSQ-COT-03-1-XL",
+     "stock": 7
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "slug": "cotton-overshirt-jacket",
+   "name": "جاكيت أوفرشيرت قطني",
+   "subtitle": "تويل قطني ثقيل بجيبين بأغطية",
+   "category": "clothing",
+   "type": "overshirt",
+   "price": 229990,
+   "compare_price": null,
+   "featured": true,
+   "status": "published",
+   "code": "NSQ-OVS-02",
+   "colors": [
+    {
+     "id": 2,
+     "product_id": 2,
+     "name": "زيتوني",
+     "hex": "#5B6146",
+     "stage_bg": null,
+     "price": null,
+     "sort": 0,
+     "in_stock": true
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "in_stock": true,
+   "image": {
+    "id": 3,
+    "product_id": 2,
+    "color_id": 2,
+    "role": "alone",
+    "url_lg": "/media/demo/photos/iVlwZ2_pY-er-sm.webp",
+    "url_sm": "/media/demo/photos/iVlwZ2_pY-er-sm.webp",
+    "url_avif": null,
+    "width": 1024,
+    "height": 1280,
+    "alt": "جاكيت أوفرشيرت قطني — زيتوني",
+    "sort": 0,
+    "is_primary": 1,
+    "kind": "ai",
+    "illustrative": 1,
+    "ref_media_id": null
+   },
+   "media": [
+    {
+     "id": 3,
+     "product_id": 2,
+     "color_id": 2,
+     "role": "alone",
+     "url_lg": "/media/demo/photos/iVlwZ2_pY-er-sm.webp",
+     "url_sm": "/media/demo/photos/iVlwZ2_pY-er-sm.webp",
+     "url_avif": null,
+     "width": 1024,
+     "height": 1280,
+     "alt": "جاكيت أوفرشيرت قطني — زيتوني",
+     "sort": 0,
+     "is_primary": 1,
+     "kind": "ai",
+     "illustrative": 1,
+     "ref_media_id": null
+    },
+    {
+     "id": 4,
+     "product_id": 2,
+     "color_id": 2,
+     "role": "model",
+     "url_lg": "/media/demo/photos/S9SrvAOGy0He-sm.webp",
+     "url_sm": "/media/demo/photos/S9SrvAOGy0He-sm.webp",
+     "url_avif": null,
+     "width": 1024,
+     "height": 1280,
+     "alt": "جاكيت أوفرشيرت قطني — زيتوني — على العارض",
+     "sort": 1,
+     "is_primary": 0,
+     "kind": "ai",
+     "illustrative": 1,
+     "ref_media_id": null
+    }
+   ],
+   "has3d": false,
+   "description": "قطعة أساسية مصممة لتُنسَّق مع بقية تشكيلة نَسَق. الخامة مختارة للاستخدام اليومي وتحافظ على شكلها بعد الغسيل.\n**العناية:** غسيل بارد على ٣٠° وتجفيف بالهواء.",
+   "size_guide": "S: صدر ٩٦–١٠٠ سم | M: ١٠٢–١٠٦ | L: ١٠٨–١١٢ | XL: ١١٤–١١٨\nالعارض طوله ١٨٥ سم ويرتدي مقاس M.",
+   "model3d_url": null,
+   "variants": [
+    {
+     "id": 5,
+     "product_id": 2,
+     "color_id": 2,
+     "size": "S",
+     "sku": "NSQ-OVS-02-1-S",
+     "stock": 4
+    },
+    {
+     "id": 6,
+     "product_id": 2,
+     "color_id": 2,
+     "size": "M",
+     "sku": "NSQ-OVS-02-1-M",
+     "stock": 1
+    },
+    {
+     "id": 7,
+     "product_id": 2,
+     "color_id": 2,
+     "size": "L",
+     "sku": "NSQ-OVS-02-1-L",
+     "stock": 8
+    },
+    {
+     "id": 8,
+     "product_id": 2,
+     "color_id": 2,
+     "size": "XL",
+     "sku": "NSQ-OVS-02-1-XL",
+     "stock": 5
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "slug": "essential-cotton-tee",
+   "name": "تيشيرت قطني أساسي",
+   "subtitle": "قطن ثقيل ٢٢٠ غرام بقصّة مريحة",
+   "category": "clothing",
+   "type": "tshirt",
+   "price": 89990,
+   "compare_price": null,
+   "featured": true,
+   "status": "published",
+   "code": "NSQ-TEE-01",
+   "colors": [
+    {
+     "id": 1,
+     "product_id": 1,
+     "name": "عاجي",
+     "hex": "#EFE9DC",
+     "stage_bg": null,
+     "price": null,
+     "sort": 0,
+     "in_stock": true
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "in_stock": true,
+   "image": {
+    "id": 1,
+    "product_id": 1,
+    "color_id": 1,
+    "role": "alone",
+    "url_lg": "/media/demo/photos/3tcfhMiCMKyl-sm.webp",
+    "url_sm": "/media/demo/photos/3tcfhMiCMKyl-sm.webp",
+    "url_avif": null,
+    "width": 1024,
+    "height": 1280,
+    "alt": "تيشيرت قطني أساسي — عاجي",
+    "sort": 0,
+    "is_primary": 1,
+    "kind": "ai",
+    "illustrative": 1,
+    "ref_media_id": null
+   },
+   "media": [
+    {
+     "id": 1,
+     "product_id": 1,
+     "color_id": 1,
+     "role": "alone",
+     "url_lg": "/media/demo/photos/3tcfhMiCMKyl-sm.webp",
+     "url_sm": "/media/demo/photos/3tcfhMiCMKyl-sm.webp",
+     "url_avif": null,
+     "width": 1024,
+     "height": 1280,
+     "alt": "تيشيرت قطني أساسي — عاجي",
+     "sort": 0,
+     "is_primary": 1,
+     "kind": "ai",
+     "illustrative": 1,
+     "ref_media_id": null
+    },
+    {
+     "id": 2,
+     "product_id": 1,
+     "color_id": 1,
+     "role": "model",
+     "url_lg": "/media/demo/photos/MDfVJsNr2TTq-sm.webp",
+     "url_sm": "/media/demo/photos/MDfVJsNr2TTq-sm.webp",
+     "url_avif": null,
+     "width": 1024,
+     "height": 1280,
+     "alt": "تيشيرت قطني أساسي — عاجي — على العارض",
+     "sort": 1,
+     "is_primary": 0,
+     "kind": "ai",
+     "illustrative": 1,
+     "ref_media_id": null
+    }
+   ],
+   "has3d": false,
+   "description": "قطعة أساسية مصممة لتُنسَّق مع بقية تشكيلة نَسَق. الخامة مختارة للاستخدام اليومي وتحافظ على شكلها بعد الغسيل.\n**العناية:** غسيل بارد على ٣٠° وتجفيف بالهواء.",
+   "size_guide": "S: صدر ٩٦–١٠٠ سم | M: ١٠٢–١٠٦ | L: ١٠٨–١١٢ | XL: ١١٤–١١٨\nالعارض طوله ١٨٥ سم ويرتدي مقاس M.",
+   "model3d_url": null,
+   "variants": [
+    {
+     "id": 1,
+     "product_id": 1,
+     "color_id": 1,
+     "size": "S",
+     "sku": "NSQ-TEE-01-1-S",
+     "stock": 0
+    },
+    {
+     "id": 2,
+     "product_id": 1,
+     "color_id": 1,
+     "size": "M",
+     "sku": "NSQ-TEE-01-1-M",
+     "stock": 5
+    },
+    {
+     "id": 3,
+     "product_id": 1,
+     "color_id": 1,
+     "size": "L",
+     "sku": "NSQ-TEE-01-1-L",
+     "stock": 7
+    },
+    {
+     "id": 4,
+     "product_id": 1,
+     "color_id": 1,
+     "size": "XL",
+     "sku": "NSQ-TEE-01-1-XL",
+     "stock": 0
+    }
+   ]
+  }
+ ]
+}
